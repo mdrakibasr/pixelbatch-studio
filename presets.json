@@ -1,0 +1,32 @@
+{
+  "Web Optimized WebP": {
+    "width": 1200,
+    "fmt": "WEBP",
+    "quality": 82,
+    "brightness": 1.0,
+    "contrast": 1.05,
+    "rotate": 0,
+    "strip_exif": true,
+    "watermark": ""
+  },
+  "E-Commerce Watermarked JPG": {
+    "width": 1000,
+    "fmt": "JPEG",
+    "quality": 85,
+    "brightness": 1.04,
+    "contrast": 1.06,
+    "rotate": 0,
+    "strip_exif": true,
+    "watermark": "PixelBatch Studio"
+  },
+  "Lossless Archival PNG": {
+    "width": 1600,
+    "fmt": "PNG",
+    "quality": 95,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "rotate": 0,
+    "strip_exif": false,
+    "watermark": ""
+  }
+}
